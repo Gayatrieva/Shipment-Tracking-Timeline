@@ -1,0 +1,26 @@
+{
+  "provider": "shopify",
+  "order_id": "SHP-10432",
+  "events": [
+    {
+      "status": "delivered",
+      "timestamp": "2026-07-22T14:32:00Z",
+      "message": "Package delivered"
+    },
+    {
+      "status": "label_purchased",
+      "timestamp": "2026-07-19T11:00:00Z",
+      "message": "Shipping label created"
+    },
+    {
+      "status": "out_for_delivery",
+      "timestamp": "2026-07-22T08:10:00Z",
+      "message": "Out for delivery"
+    },
+    {
+      "status": "in_transit",
+      "timestamp": "2026-07-20T19:45:00Z",
+      "message": ""
+    }
+  ]
+}

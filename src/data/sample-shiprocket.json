@@ -1,0 +1,26 @@
+{
+  "provider": "shiprocket",
+  "awb_number": "SR88213377",
+  "tracking_data": [
+    {
+      "current_status": "PICKED_UP",
+      "status_date": "19-07-2026 11:30:00"
+    },
+    {
+      "current_status": "IN_TRANSIT",
+      "status_date": "20-07-2026 09:15:00"
+    },
+    {
+      "current_status": "IN_TRANSIT",
+      "status_date": "20-07-2026 09:15:00"
+    },
+    {
+      "current_status": "OUT_FOR_DELIVERY",
+      "status_date": "21-07-2026 07:50:00"
+    },
+    {
+      "current_status": "DELIVERED",
+      "status_date": "21-07-2026 16:05:00"
+    }
+  ]
+}

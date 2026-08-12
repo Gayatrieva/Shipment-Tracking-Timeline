@@ -1,0 +1,22 @@
+{
+  "provider": "nimbuspost",
+  "shipment_id": "NP-556291",
+  "history": [
+    {
+      "event_status": "BOOKED",
+      "event_time": 1721260800
+    },
+    {
+      "event_status": "IN_TRANSIT",
+      "event_time": 1721347200
+    },
+    {
+      "event_status": "OUT_FOR_DELIVERY",
+      "event_time": 1721433600
+    },
+    {
+      "event_status": "RTO_INITIATED",
+      "event_time": 1721520000
+    }
+  ]
+}
